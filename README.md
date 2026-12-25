@@ -28,7 +28,7 @@
 class Dormindo : public Developer {
 public:
     string username = "Dormindo";
-    string from     = "Brasil 🇧🇷";
+    string from     = "Russia 🇷🇺";
     string focus    = "Full Stack + Systems";
     string fuel     = "(nível: crítico)";
 
